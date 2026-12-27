@@ -5,39 +5,58 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zhipeng Qiao | City University of Hong Kong</title>
 <style>
-body{max-width:740px;margin:clamp(32px,6vw,70px) auto;padding:0 6%;background:white;color:#25282c;font:16px/1.6 system-ui,sans-serif}
-h1,h2{font-family:Georgia,serif;color:#141619}
-h1{font-size:38px;line-height:1.2;margin:0 0 6px}
-h2{font-size:23px;margin:28px 0 14px;padding-bottom:4px;border-bottom:1px solid #ddd}
-a{color:#18538c;text-underline-offset:3px;overflow-wrap:anywhere}
-address{display:flex;flex-wrap:wrap;gap:4px 24px;font-style:normal;font-size:15px}
-ul{padding-left:20px}li{margin-bottom:6px}
-p{margin:0 0 14px}
-small{float:right;color:#555;font-size:14px}
-@media(max-width:600px){small{float:none;display:block}small+br{display:none}h1{font-size:33px}}
-</style>
-</head>
+*{box-sizing:border-box}
+body{max-width:960px;margin:auto;padding:0 38px;color:#293745;background:white;font:16px/1.65 system-ui,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:18px}
+header{padding:48px 0 28px;border-bottom:2px solid #183e64}
+h1,h2,h3{margin:0;color:#163653;font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(39px,5vw,54px);letter-spacing:-1px;margin-bottom:10px}
+h2{font-size:28px;margin-bottom:17px}
+h3{font-size:21px;margin-bottom:6px}
+a{color:#165c92;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{color:#913b33}
+address{display:grid;gap:7px;font:normal 14px/1.6 system-ui;border-left:1px solid #ccd7e0;padding-left:24px}
+address a{display:block}
+section{padding:26px 0;border-bottom:1px solid #ccd7e0}
+p{margin:0}p+p{margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 42px;font-size:15.5px}
+article{display:grid;grid-template-columns:74px 1fr auto;gap:16px;align-items:start}
+article+article{margin-top:24px}
+abbr{font:bold 17px/1.4 Georgia;text-align:center;border-block:1px solid;padding:8px 0;margin-top:4px;color:#9c205e}
+article+article abbr{color:#942d35}
+article a{font-size:17px;font-weight:650;text-decoration:none}
+article a:hover{text-decoration:underline}
+small,time,footer{font-size:14px;color:#586979}
+footer{padding:22px 0 36px;font-size:13px;flex-wrap:wrap}
+@media(max-width:740px){
+body{padding:0 6%}header{display:block;padding:32px 0 22px}address{margin-top:14px;border:none;padding:0;gap:3px}address a{display:inline}
+.grid{grid-template-columns:1fr;gap:18px}article{grid-template-columns:1fr;gap:3px}abbr{display:none}footer{gap:4px 16px}}
+</style></head>
 <body>
-<main>
-<h1>Zhipeng Qiao</h1>
+<header><div><h1>Zhipeng Qiao</h1>
+<strong>MSc Student in Artificial Intelligence</strong><br>
+Department of Computer Science<br>
+City University of Hong Kong &middot; Hong Kong SAR, China</div>
 <address aria-label="Contact">
 <span>Email: <a href="mailto:zhipeqiao2-c@my.cityu.edu.hk">zhipeqiao2-c@my.cityu.edu.hk</a></span>
 <span>ORCID: <a href="https://orcid.org/0009-0003-4185-8716">0009-0003-4185-8716</a></span>
 </address>
-<h2>About Me</h2>
-<p>I am pursuing an MSc in Artificial Intelligence in the Department of Computer Science at City University of Hong Kong. I received my Bachelor of Engineering in Computer Science and Technology from Shandong University, Weihai, in June 2025.</p>
-<p>My interests lie at the intersection of computer vision and natural language processing. I study how vision-language models weigh conflicting evidence. For example, when a word in an image names a different object from the one shown, which cue guides the model's prediction?</p>
-<p>I am also interested in how to evaluate the reasoning of large language models and their multimodal counterparts, particularly when small changes in wording or visual context lead to different answers.</p>
-<h2>Research Interests</h2>
-<ul>
-<li><strong>Multimodal Learning</strong> &mdash; Vision-language alignment and cross-modal understanding.</li>
-<li><strong>Large Language Models</strong> &mdash; Reasoning, generalization, and reliability.</li>
-<li><strong>Explainable AI</strong> &mdash; Model interpretability and explanation faithfulness.</li>
-<li><strong>Computer Vision</strong> &mdash; Visual representation learning and image understanding.</li>
-</ul>
-<h2>Education</h2>
-<p><strong>City University of Hong Kong</strong><small>Aug 2026 &ndash; Present</small><br>MSc in Artificial Intelligence</p>
-<p><strong>Shandong University, Weihai</strong><small>Sep 2021 &ndash; Jun 2025</small><br>BEng in Computer Science and Technology</p>
-</main>
-</body>
-</html>
+</header>
+<main>
+<section><h2>About Me</h2>
+<p>I am a master's student at City University of Hong Kong, working at the intersection of computer vision and natural language processing. I received my BEng in Computer Science and Technology from Shandong University, Weihai, in June 2025.</p>
+<p>My interest in multimodal learning grew out of a question about CLIP. If a photograph shows a pear but the word &ldquo;apple&rdquo; appears in the background, which cue guides the model's prediction? I explored this question by varying the words in images and testing whether visual explanations identified the regions that influenced the model.</p>
+<p>I am interested in extending this approach to multimodal language models. In particular, I want to understand when a change in an answer reflects new visual evidence and when it simply reflects a change in wording.</p></section>
+<section><h2>Research Interests</h2>
+<div class="grid">
+<div><h3>Multimodal Learning</h3><p>How do models connect words with objects and relationships in a scene? I explore this through image-text retrieval and caption matching.</p></div>
+<div><h3>Large Language Models</h3><p>I am interested in whether models reach consistent conclusions when a reasoning problem is rephrased or presented in an unfamiliar context.</p></div>
+<div><h3>Explainable AI</h3><p>I study the faithfulness of visual explanations by testing how a prediction changes when highlighted image regions are removed or restored.</p></div>
+<div><h3>Computer Vision</h3><p>I am interested in how visual representations capture small objects in complex scenes, particularly in aerial images where scale and viewpoint vary.</p></div>
+</div></section>
+<section><h2>Education</h2>
+<article><abbr>CityUHK</abbr><div><a href="https://www.cityu.edu.hk/">City University of Hong Kong</a><br>MSc in Artificial Intelligence<br><small>Department of Computer Science</small></div><time>Aug 2026 &ndash; Present</time></article>
+<article><abbr>SDU</abbr><div><a href="https://www.wh.sdu.edu.cn/">Shandong University, Weihai</a><br>BEng in Computer Science and Technology<br><small>School of Mechanical, Electrical &amp; Information Engineering</small></div><time>Sep 2021 &ndash; Jun 2025</time></article>
+</section></main>
+<footer><span>&copy; 2026 Zhipeng Qiao</span><span>Last updated December 2026</span></footer>
+</body></html>
